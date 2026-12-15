@@ -33,7 +33,7 @@ You still need to install the tree-sitter grammars for superhtml, supermd, javas
 (unless (treesit-language-available-p 'superhtml)
   (require 'treesit)
   (add-to-list 'treesit-language-source-alist
-   '(superhtml "https://github.com/kristoff-it/superhtml" "master" "tree-sitter-superhtml/src" nil nil))
+   '(superhtml "https://github.com/kristoff-it/superhtml" "main" "tree-sitter-superhtml/src" nil nil))
   (treesit-install-language-grammar 'superhtml))
 
 (unless (treesit-language-available-p 'javascript)
